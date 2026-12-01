@@ -83,7 +83,7 @@
 
 ## 加密频道
 
-支持 ClearKey 加密的频道（常见于 `.mpd` 的 DASH 直播），在 M3U 里用 `#KODIPROP` 写上密钥即可，写法见下面的 [样例](#clearkey-加密频道)。Widevine 等需要授权服务器的加密方式不支持。
+支持 ClearKey 加密的频道（常见于 `.mpd` 的 DASH 直播），在 M3U 里用 `#KODIPROP` 写上密钥，或者写上取密钥的网址，写法见下面的 [样例](#clearkey-加密频道)。Widevine、PlayReady 等加密方式不支持。
 
 ## 请求头（User-Agent）
 
@@ -146,7 +146,18 @@ http://example.com/live/sport.m3u8
 https://example.com/live/discovery/manifest.mpd
 ```
 
-`license_type` 写 `clearkey` 或 `org.w3.clearkey` 都可以；需要请求头时，`#EXTVLCOPT` 也写在同一个位置。
+一个频道有几把密钥（比如画面和声音各一把）时，用逗号隔开：`KID1:KEY1,KID2:KEY2`。
+
+直播源给的是取密钥的网址（ClearKey 授权服务器）时，`license_key` 直接写这个网址，以 `http://` 或 `https://` 开头，VsTV 播放时会去这个网址取密钥：
+
+```
+#EXTINF:-1 group-title="新闻",新闻频道
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://example.com/key/news
+https://example.com/live/news/manifest.mpd
+```
+
+`license_type` 写 `clearkey` 或 `org.w3.clearkey` 都可以；需要请求头时，`#EXTVLCOPT` 也写在同一个位置。密钥写错时，这个频道会提示解密失败。
 
 ### 一个频道多条线路
 

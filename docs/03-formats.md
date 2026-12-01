@@ -60,7 +60,7 @@ http://example.com/live/cctv1.m3u8
 | `tvg-logo` | 台标 |
 | `catchup`、`catchup-source`、`catchup-days` | 回看模板和可回看天数，见 [节目单与回看](05-epg.md) |
 | `#EXTVLCOPT:http-user-agent=…`、`#EXTVLCOPT:http-referrer=…` | 播放这个频道时带上的请求头 |
-| `#KODIPROP:inputstream.adaptive.license_type=clearkey` 和 `license_key=…` | ClearKey 加密频道的密钥 |
+| `#KODIPROP:inputstream.adaptive.license_type=clearkey` 和 `license_key=…` | ClearKey 加密频道的密钥，`KID:KEY` 或取密钥的网址 |
 
 同一个分组里频道名相同的几行，会合并成一个频道的多条线路。请求头、加密频道等更多写法见 [直播源管理 → 常见写法样例](04-sources.md#常见写法样例)。
 
