@@ -140,10 +140,10 @@ http://example.com/live/sport.m3u8
 
 ```
 #EXTM3U
-#EXTINF:-1 tvg-id="Discovery" group-title="纪录片",Discovery
+#EXTINF:-1 group-title="示例",示例频道
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3ff02fcd80c2e3230c52ae70fe903410:c3a58ec867cc25829e1fbe8938442553
-https://example.com/live/discovery/manifest.mpd
+#KODIPROP:inputstream.adaptive.license_key=00112233445566778899aabbccddeeff:ffeeddccbbaa99887766554433221100
+https://example.com/live/demo/manifest.mpd
 ```
 
 一个频道有几把密钥（比如画面和声音各一把）时，用逗号隔开：`KID1:KEY1,KID2:KEY2`。
