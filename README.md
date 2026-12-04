@@ -10,7 +10,7 @@
 <br>
 🚀 <strong>体积不足 10MB</strong> | ⚡ <strong>秒开体验</strong> | 📺 <strong>支持 4K/组播/回看</strong> | 🤖 <strong>AI 实时字幕</strong>
 <br>
-📖 <a href="https://github.com/vesaaa/vstv/blob/main/docs/README.md"><strong>使用帮助</strong></a> | 💬 <a href="https://t.me/vsshare_chat"><strong>Telegram 交流群</strong></a>
+📖 <a href="https://github.com/vesaaa/vstv/blob/main/docs/README.md"><strong>使用帮助</strong></a> | 💬 <a href="https://t.me/vsshare_chat"><strong>Telegram 交流群</strong></a> | 🌐 <a href="README.en.md"><strong>English</strong></a>
 </div>
 </div>
 
