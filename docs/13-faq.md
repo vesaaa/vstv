@@ -99,6 +99,10 @@ HDR 频道（徽章显示 HDR10、HLG、杜比视界）要电视本身支持 HDR
 
 见 [手机访问与网络](10-network.md#用手机改设置)。
 
+### 界面变成英文了
+
+新装的 VsTV 跟随系统语言，系统不是中文（很多电视盒子出厂是英文系统）就显示英文。改回中文：电视在 **Settings → Interface → Language**，手机在 **Settings → Appearance → Language**，选「简体中文」。VsTV 会重新打开一次。
+
 ### 在线更新点了没反应
 
 要允许 VsTV「安装未知应用」，见 [软件更新](11-update.md#点了更新没反应)。

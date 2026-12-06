@@ -57,7 +57,7 @@ http://example.com/live/cctv1.m3u8
 | `x-tvg-url` / `url-tvg`（写在第一行） | 节目单地址，多个地址用逗号隔开，一个打不开会试下一个 |
 | `group-title` | 分组，不写就归到「其他」 |
 | `tvg-name`、`tvg-id` | 频道名、对应节目单里的哪个频道 |
-| `tvg-logo` | 台标 |
+| `tvg-logo` | 台标，频道列表里显示；电台播放时画面中间也显示它 |
 | `catchup`、`catchup-source`、`catchup-days` | 回看模板和可回看天数，见 [节目单与回看](05-epg.md) |
 | `#EXTVLCOPT:http-user-agent=…`、`#EXTVLCOPT:http-referrer=…` | 播放这个频道时带上的请求头 |
 | `#KODIPROP:inputstream.adaptive.license_type=clearkey` 和 `license_key=…` | ClearKey 加密频道的密钥，`KID:KEY` 或取密钥的网址 |

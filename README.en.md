@@ -27,7 +27,7 @@
 **VsTV does not include or provide any playlists or content.** After installing, add playlist addresses you are legally entitled to use.
 
 > [!NOTE]
-> **English interface**: from version 2.8.6 (now in beta on [Releases](https://github.com/vesaaa/vstv/releases)), VsTV can show its interface in English. New installs follow the system language (Chinese if the system is Chinese, English otherwise). Change it any time on the TV in **Settings → Interface → Language**, or on a phone in **Settings → Appearance → Language**. Version 2.8.5 and earlier are Chinese only.
+> **English interface**: from version 2.8.6, VsTV can show its interface in English. New installs follow the system language (Chinese if the system is Chinese, English otherwise). Change it any time on the TV in **Settings → Interface → Language**, or on a phone in **Settings → Appearance → Language**. Version 2.8.5 and earlier are Chinese only.
 >
 > The [user guide](https://github.com/vesaaa/vstv/blob/main/docs/README.md) and the Telegram group are in Chinese.
 
