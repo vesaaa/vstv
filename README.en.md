@@ -10,7 +10,7 @@
 <br>
 🚀 <strong>Under 10 MB</strong> | ⚡ <strong>Opens in a second</strong> | 📺 <strong>4K / multicast / replay</strong> | 🤖 <strong>AI live subtitles</strong>
 <br>
-🌐 <a href="README.md"><strong>简体中文</strong></a> | <strong>English</strong> | 💬 <a href="https://t.me/vsshare_chat"><strong>Telegram group</strong></a>
+🏠 <a href="https://www.vstvapp.com/"><strong>Website</strong></a> | 🌐 <a href="README.md"><strong>简体中文</strong></a> | <strong>English</strong> | 💬 <a href="https://t.me/vsshare_chat"><strong>Telegram group</strong></a>
 </div>
 </div>
 
