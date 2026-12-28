@@ -203,6 +203,12 @@ rtp://239.3.1.2:8000
 http://example.com/live/cctv1.m3u8
 ```
 
+直播源用时间戳的，格式写 `10`（10 位时间戳，秒，也可以写 `timestamp`）或 `13`（13 位时间戳，毫秒）：
+
+```
+catchup-source="?startTime=${(b)10}&endTime=${(e)10}"
+```
+
 rtp2httpd 等常用的 `{utc:YmdHMS}`、`{utcend:YmdHMS}` 写法也认识。更多说明见 [节目单与回看](05-epg.md#回看)。
 
 ## 打不开的时候
