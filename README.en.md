@@ -37,7 +37,7 @@
 
 - **🎨 New settings screen**: menu on the left, content on the right, 9 categories at a glance (Playlist, Guide, Playback, Interface, Favorites & merging, AI subtitles, Network, Advanced, About). Move through the menu to preview each page, press Right to enter and Left to go back. Options that used to take several presses now open a list from the right side. All descriptions rewritten in plain language.
 - **🏷️ Picture and sound badges**: under the channel name in the quick panel, a row of badges shows 4K / 1080p, HDR10 / HLG / Dolby Vision, 50 / 60 fps, Dolby Atmos, Audio Vivid, 5.1 / 7.1 channels and so on.
-- **🤖 AI subtitles**: live translation of foreign-language programs into Chinese subtitles, using Alibaba Cloud Model Studio, or tvgo running on your own mini PC for **local translation with no key and no cost**.
+- **🤖 AI subtitles**: live translation of foreign-language programs into Chinese subtitles, using Alibaba Cloud Model Studio, Google Gemini or OpenAI, or tvgo running on your own mini PC for **local translation with no key and no cost**.
 - **➕ Easier to add playlists**: Find automatically, Scan with phone, Enter address and Ask for help, all in one place. **Find automatically** locates tvgo and rtp2httpd on your network in seconds.
 - **🤝 Ask for help / share playlists**: for relatives who can't add a playlist themselves, the TV shows a 4-digit number, and family members can send a playlist to it from their own VsTV.
 - **🖼️ New logo**: new app icon and TV banner; themed icon that follows the system colors on Android 13 and later.
@@ -125,12 +125,15 @@ Live translation of foreign-language programs into Chinese subtitles; Chinese pr
   2. Create an **API key** and note the **workspace ID** (like `ws-xxxxxxxx`).
   3. Enter them in VsTV **Settings → AI subtitles**, or choose "Enter key on phone" and paste them on the web page after scanning.
   4. Alibaba Cloud charges by listening time; turn subtitles off when you're not watching foreign-language programs.
+- **Google Gemini / OpenAI (ChatGPT)**: detect the program language automatically; you use your own API key, they charge by time, and your network must be able to reach them:
+  - Create a Gemini key in **[Google AI Studio](https://aistudio.google.com)**. On the free tier, Google may use what is sent to improve its products.
+  - Create an OpenAI key at **[platform.openai.com](https://platform.openai.com)** and add credit first. A ChatGPT subscription doesn't include API use.
 
 To use it, open **quick menu → AI subtitles** while watching. It applies to the current channel only and turns off when you change channels.
 
 Notes:
 - With subtitles on, the picture runs a few seconds behind live ("Subtitle lead time", adjustable from 3 to 8 seconds) so subtitles line up with the sound.
-- Subtitle size, position, style (short / long lines) and whether to show the original text as well can all be changed in settings.
+- Subtitle size, position, style (short / long lines) and whether to show the original text as well can all be changed in settings. Subtitles take two lines at most; long sentences are shown in parts.
 - Dolby audio can be translated on any device; Audio Vivid audio needs the Audio Vivid build.
 - AI subtitles aren't available in split screen or for DASH / RTSP playlists yet.
 
@@ -184,7 +187,7 @@ The player is built on **Media3 (ExoPlayer)** and detects the protocol from each
 - [x] Favorites and "Favorites only" elder mode
 - [x] Split screen (side by side / 2×2 grid)
 - [x] Picture-in-picture
-- [x] AI subtitles (TVGO local translation / Alibaba Cloud Model Studio)
+- [x] AI subtitles (TVGO local translation / Alibaba Cloud Model Studio / Google Gemini / OpenAI)
 - [x] Picture and sound badges, detailed "Decoding & stream" info
 - [x] Dolby audio, audio passthrough, Audio Vivid (AV3A, Audio Vivid build)
 - [x] Multiple audio tracks
